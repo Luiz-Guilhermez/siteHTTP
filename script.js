@@ -26,6 +26,7 @@ function getProducts() {
 
 // GET 2 - produto por ID
 function getProductById(id) {
+  history.pushState({}, "", ?id=${id});
   const query = { id };
   const product = products.find(p => p.id === id);
 
