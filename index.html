@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simulador de E-commerce (HTTP Methods)</h1>
+
+<section class="box">
+  <h2>Produtos (GET)</h2>
+  <div id="productList"></div>
+</section>
+
+<section class="box">
+  <h2>🛒 Carrinho 🛒</h2>
+  <div id="cartList"></div>
+
+  <div class="actions">
+    <button onclick="checkout()">Finalizar Compra (POST)</button>
+
+    <button onclick="updateUser()">Atualizar Usuário (PUT)</button>
+
+    <button onclick="cancelOrder()">Cancelar Pedido (DELETE)</button>
+  </div>
+</section>
+
+<section class="box">
+  <h2>Resposta da API (Simulada)</h2>
+  <textarea id="response" readonly></textarea>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
